@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Raspberry PI Pico") (type "KiCad") (uri "C:/Users/bradley.long/OneDrive - Puffer-Sweiven LP/kicad/KiCad-RP-Pico/RP-Pico Libraries/MCU_RaspberryPi_and_Boards.pretty") (options "") (descr ""))
+)

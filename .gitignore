@@ -1,0 +1,9 @@
+**/bin
+**/obj
+*/workspaces
+.Xil
+/.vscode
+**vivado*.jou
+**vivado*.log
+**hs_err_pid*
+/build

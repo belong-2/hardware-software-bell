@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.30",
+  "version": "2.0.0",
+  "id": "${{TEAMS_APP_ID}}",
+  "developer": {
+    "name": "Puffer-Sweiven LLC",
+    "websiteUrl": "https://servicedesk.puffer.com",
+    "privacyUrl": "https://servicedesk.puffer.com",
+    "termsOfUseUrl": "https://servicedesk.puffer.com"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Helpdesk Bell(${{APP_NAME_SUFFIX}})",
+    "full": "Puffer-Sweiven Helpdesk Bell"
+  },
+  "description": {
+    "short": "Walk-up center bell orchestrator",
+    "full": "full description for helpdesk_bell"
+  },
+  "accentColor": "#FFFFFF",
+  "supportsChannelFeatures": "tier1",
+  "bots": [
+    {
+      "botId": "${{BOT_ID}}",
+      "scopes": ["team"],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "supportsTargetedMessages": false,
+      "commandLists": [
+        {
+          "scopes": ["team"],
+          "triggers": ["mention"],
+          "commands": [
+            {
+              "title": "ring",
+              "description": "For test ring functionality"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeExtensions": [],
+  "configurableTabs": [],
+  "staticTabs": [],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": []
+}

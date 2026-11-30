@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/windows/" />
+  <Folder Name="/windows/HelpDeskBell.Device/">
+    <Project Path="windows/HelpDeskBell.Device/HelpdeskBell.Device.csproj" />
+  </Folder>
+  <Folder Name="/windows/HelpDeskBell.Monitor/">
+    <Project Path="windows/HelpDeskBell.Monitor/HelpdeskBell.Monitor.csproj" />
+  </Folder>
+  <Folder Name="/windows/HelpDeskBell.Service/">
+    <Project Path="windows/HelpDeskBell.Service/HelpdeskBell.Service.csproj" />
+  </Folder>
+</Solution>
